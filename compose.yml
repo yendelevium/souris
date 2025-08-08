@@ -1,0 +1,5 @@
+services:
+  souris:
+    stdin_open: true
+    tty: true
+    image: souris
